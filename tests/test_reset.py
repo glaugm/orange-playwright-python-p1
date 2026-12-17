@@ -1,5 +1,5 @@
 from playwright.sync_api import Page, expect
-from pages.reset_password_page import ResetPage
+from pages.reset_page import ResetPage
 
 def test_reset_email(page: Page):
     login_page = ResetPage(page)
