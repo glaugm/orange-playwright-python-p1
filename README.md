@@ -15,3 +15,29 @@ orange-playwright-python-p1/
 ├── .gitignore
 ├── pytest.ini
 └── requirements.txt
+```
+
+## Cenários cobertos
+
+### Login (`test_login.py`)
+* **Login com sucesso:** valida o redirecionamento para o Dashboard após credenciais válidas.
+* **Login com senha inválida:** valida a exibição da mensagem de erro (`Invalid credentials`).
+
+### Recuperação de senha (`test_reset.py`)
+* **Solicitação de reset:** valida o envio do formulário de recuperação de senha.
+* **Botão Cancel:** valida que o usuário sai da tela de recuperação ao clicar em cancelar.
+
+## Como executar os testes
+
+1. Instale as dependências:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Instale os navegadores do Playwright (caso ainda não tenha feito):
+   ```bash
+   playwright install
+   ```
+3. Execute a suíte de testes:
+   ```bash
+   pytest
+   ```
